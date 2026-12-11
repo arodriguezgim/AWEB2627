@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrays</title>
+    <script>
+        let frutas = ["manzana", "melocoton", "piña"];
+        console.log( frutas[1] );
+        console.log( frutas[0] );
+        // Podemos cambiar el valor del Array
+        frutas[1] = "sandía";
+        console.log( frutas );
+        // Si sabemos el tamaño podemos añadir un valor de esta forma
+        frutas[3] = "uva";
+        console.log( frutas );
+        // Métodos básicos de los Arrays
+        // El método push sirve para añadir un valor al final del array
+        frutas.push("pera");
+        console.log( frutas );
+        // unshift añade un elemento AL PRINCIPIO
+        frutas.unshift("mango");
+        console.log( frutas );
+        // Para saber el tamaño que tengo del array
+        console.log(  frutas.length     );
+
+        // Recorrer UN ARRAY
+        for (let i = 0; i < frutas.length; i++ ){
+            console.log(  frutas[i]    );
+        }
+        // El método slice devuelve una copia parcial del array
+        let frutitas = frutas.slice(0, 2);
+        console.log( frutitas );
+        // El método reverse lo que hace es invertir el array
+        frutas.reverse();
+        console.log( frutas );
+        // Ordena en orden alfabético
+        frutas.sort();
+        console.log( frutas );
+    </script>
+</head>
+<body>
+    <h1>Arrays</h1>
+</body>
+</html>
