@@ -43,9 +43,47 @@
         }
 
         console.log( "El mayor número del array es: " + encontrarMayor( numeros )          )
-        
+    
+        // Escribe una función que reciba un array de palabras y devuelva la palabra más larga.
+        let frase = ["Hola", "a", "todos", "los", "aqui", "presentes"]
+        function palabraMasLarga( arr ){
+            let larga = arr[0]
+            for ( let i = 0; i < arr.length; i++ ){
+                if ( arr[i].length > larga.length ){
+                    larga = arr[i]
+                }
+            }
+            return larga
+        }
 
+        console.log( "La palabra más larga es: "+ palabraMasLarga( frase ) )
 
+        //  Crea una función que reciba un array de números y 
+        // devuelva un nuevo array con cada número multiplicado por 2.
+        let arrayNumeros = [2, 5, 67, 23, 1, 89, 2]
+        function multiplicarPorDos( arr ) {
+            let arrayNuevo = []
+            for ( let i = 0; i < arr.length; i++ ){
+                arrayNuevo.push( arr[i] * 2 )
+            }
+            return arrayNuevo
+        }
+
+        console.log("El nuevo Array es: " + multiplicarPorDos( arrayNumeros ))
+        // Escribe una función que reciba un array y un número, 
+        // y devuelva true si el número existe en el array.
+        function existeNumero( arr, num ){
+            for ( let i = 0; i < arr.length; i++ ){
+                if ( arr[i] === num ){
+                    return true
+                }
+            }
+            return false
+        }
+        console.log( existeNumero( arrayNumeros, 67 ) )
+        // Crea una función que reciba un array de números y devuelva 
+        // un nuevo array solo con los números positivos.
+        let otrosNumeros = [ 7, 8, 24, -45, -1, 9, -20]
 
     </script>
 </head>
